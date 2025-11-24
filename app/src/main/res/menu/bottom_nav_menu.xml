@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_games"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="@string/nav_games" />
+    <item
+        android:id="@+id/navigation_apps"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="@string/nav_apps" />
+    <item
+        android:id="@+id/navigation_search"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="@string/nav_search" />
+    <item
+        android:id="@+id/navigation_books"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="@string/nav_books" />
+</menu>

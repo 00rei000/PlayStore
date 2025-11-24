@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PlayStore</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_books">Books</string>
+</resources>
